@@ -1,0 +1,43 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "python",
+      "args": ["D:/new python/Hackathone 0/G Personal AI/mcp-servers/basic_mcp_server.py", "email", "stdio"],
+      "env": {
+        "DRY_RUN": "true",
+        "VAULT_PATH": "D:/new python/Hackathone 0/G Personal AI/AI_Employee_Vault"
+      }
+    },
+    "payment": {
+      "command": "python",
+      "args": ["D:/new python/Hackathone 0/G Personal AI/mcp-servers/basic_mcp_server.py", "payment", "stdio"],
+      "env": {
+        "DRY_RUN": "true",
+        "VAULT_PATH": "D:/new python/Hackathone 0/G Personal AI/AI_Employee_Vault"
+      }
+    },
+    "social_media": {
+      "command": "python",
+      "args": ["D:/new python/Hackathone 0/G Personal AI/mcp-servers/social_media_mcp.py", "stdio"],
+      "env": {
+        "DRY_RUN": "true",
+        "VAULT_PATH": "D:/new python/Hackathone 0/G Personal AI/AI_Employee_Vault",
+        "TWITTER_API_KEY": "",
+        "FACEBOOK_ACCESS_TOKEN": "",
+        "LINKEDIN_ACCESS_TOKEN": "",
+        "INSTAGRAM_ACCESS_TOKEN": ""
+      }
+    },
+    "odoo_accounting": {
+      "command": "python",
+      "args": ["D:/new python/Hackathone 0/G Personal AI/mcp-servers/odoo_mcp.py", "stdio"],
+      "env": {
+        "DRY_RUN": "true",
+        "VAULT_PATH": "D:/new python/Hackathone 0/G Personal AI/AI_Employee_Vault",
+        "ODOO_URL": "http://localhost:8069",
+        "ODOO_DB": "odoo",
+        "ODOO_API_KEY": "admin"
+      }
+    }
+  }
+}

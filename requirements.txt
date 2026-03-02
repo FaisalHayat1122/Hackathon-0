@@ -1,0 +1,55 @@
+# AI Employee - Gold Tier Requirements
+# Complete dependencies for all Gold Tier features
+
+# ===== Core Dependencies =====
+watchdog>=4.0.0          # File system monitoring
+python-dotenv>=1.0.0     # Environment variable management
+
+# ===== HTTP & API =====
+requests>=2.31.0         # HTTP requests
+aiohttp>=3.9.0           # Async HTTP
+
+# ===== Browser Automation (WhatsApp Watcher) =====
+playwright>=1.40.0       # Browser automation for WhatsApp Web
+
+# ===== Gmail Integration =====
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.1.0
+
+# ===== Social Media APIs =====
+# Twitter/X
+tweepy>=4.14.0
+# Facebook
+facebook-sdk>=3.1.0
+# LinkedIn (unofficial)
+linkedin-api>=2.0.0
+
+# ===== Payment Integration =====
+stripe>=7.0.0            # Stripe payments
+paypalrestsdk>=1.13.0    # PayPal API
+
+# ===== Odoo ERP Integration =====
+# Uses requests for JSON-RPC API (already included)
+
+# ===== Development & Testing =====
+pytest>=7.4.0            # Testing framework
+pytest-asyncio>=0.21.0   # Async test support
+
+# ===== Utilities =====
+pyyaml>=6.0              # YAML parsing for configs
+rich>=13.0.0             # Terminal formatting
+
+# ===== Optional: Cloud Deployment =====
+# paramiko>=4.0.0        # SSH for cloud VM management
+# fabric>=3.0.0          # Remote deployment
+
+# ===== Installation =====
+# pip install -r requirements.txt
+# 
+# For minimal installation (Bronze tier):
+# pip install watchdog python-dotenv requests
+#
+# For Gold tier:
+# pip install -r requirements.txt
+# playwright install  # For WhatsApp watcher
